@@ -1,0 +1,18 @@
+name: Arch Linux (PDT)
+logo: arch
+branch: core
+min_requirements:
+  disk_gb: 15
+  ram_gb: 4
+base_packages:
+  - base
+  - base-devel
+  - linux
+  - linux-firmware
+  - mkinitcpio
+tools:
+  pacstrap: pacstrap
+  squashfs: mksquashfs
+  iso: xorriso
+notes: |
+  MVP profile to test wizard flow and output artifacts.
