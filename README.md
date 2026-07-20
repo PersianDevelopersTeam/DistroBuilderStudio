@@ -1,12 +1,14 @@
-# PDT Studio (PyQt) — MVP
+# Distro Builder Studio
 
+DBS is a Distribution Engineering Platform.
 
-Calamares‑style wizard to build Linux ISOs (prototype).
+It standardizes the design, development,
+validation and build process of Linux distributions.
 
+Current Status
 
-## Run
-```bash
-python -m venv .venv
-source .venv/bin/activate # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-python pdtstudio/main.py
+Planning Phase
+
+Current Milestone
+
+M1 Foundation

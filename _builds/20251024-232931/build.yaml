@@ -1,4 +1,0 @@
-distro: arch
-checks:
-  missing_required: []
-  missing_optional: []
